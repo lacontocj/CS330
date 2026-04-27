@@ -1,2 +1,7 @@
 # CS330
 SNHU CS 330 Portfolio
+
+
+This project has helped me see programming from a slightly different perspective for the sole reason of having to use C++. Many other languages handle the lower level processes for you, but C++ forces you to really write out everything you want it to do. For example, having to load the meshes before being able to draw them. For this project, I worked through each shape or object in chunks to make it more manageable. Rather than adding everything in at once and configuring it, I started from the ground up to create a 3D car. This could be applied to future work if I end up working with UI/UX because it helped me grasp the coordinate system a bit better.
+For this project, I had to work on constantly testing and iterating my designs until they were what I wanted. In other programs, I am able to write quite a bit before testing and making changes. For this 3D scene, every coordinate or size value had to be tested and viewed before moving on to the next. Throughout the milestones, I was able to tackle each portion of this project in manageable bits. Before starting, the idea of recreating an image in an OpenGL scene seemed daunting. By the end of it, I had most of the program set up and only had to add shapes or textures.
+Understanding computational graphics and visualization can help me in the future for any classes that involve any level of UI/UX design. In my professional career, the same concept applies, but I will also have the knowledge of what is happening behind the scenes to make the visualization work.
